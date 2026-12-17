@@ -1,0 +1,9 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[settings]
+idiomatic_version_file_enable_tools = ["rust"]
+
+[tools]
+cargo-deny = "0.22.1"
+zig = "0.17.0"
+"cargo:cargo-zigbuild" = "0.24.0"
+"cargo:cargo-machete" = "0.10.1"

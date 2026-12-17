@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[WRN] trust/vault-ba967010b0f9bec3 was not recovered: parse vault envelope: missing field `entries`
+[INF] wrote 1 recovered mnemonic(s) to <tmp>/out
+[INF] restore summary: 1 vault(s) recovered; 1 failed
